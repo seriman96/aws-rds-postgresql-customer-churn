@@ -117,4 +117,4 @@ This project provided practical experience working with PostgreSQL in an AWS clo
 
 It strengthened my understanding of database administration, cloud connectivity, access control, performance investigation, backup and recovery, and operational monitoring.
 
-The project represents a practical foundation for continuing to develop my skills in cloud database administration and AWS infrastructure.
+The project represents a practical foundation for continuing to develop my skills in cloud database administration and AWS infrastructure. 
